@@ -2,6 +2,8 @@ The test is four problems.
 
 ## Expected Knowledge
 
+This isn't necessarily all the questions will be composed of, but is an indication of the roughly-expected level of skill.
+
 ### Question 1
 
 * Working with numbers.
