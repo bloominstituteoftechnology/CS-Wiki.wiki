@@ -28,25 +28,25 @@ If you submit and pass fewer than 100% of the tests, you'll receive partial cred
 
 ### Scoring Table
 
-If you get 100% of tests passing for the listed questions in the left column, your base score is on the right. In parenthesis is the modifier range, ±12 points from the base score.
+If you get 100% of tests passing for the listed questions in the left column, your base score is in the center. On the right is the modifier range, ±12 points from the base score.
 
-```
-1 . . .: 662 (650-674)
-. 2 . .: 700 (688-712)
-1 2 . .: 712 (700-724)
-. . 3 .: 731 (719-743)
-1 . 3 .: 743 (731-755)
-. 2 3 .: 750 (738-762)
-1 2 3 .: 763 (751-775)
-. . . 4: 780 (768-792)
-1 . . 4: 792 (780-804)
-. 2 . 4: 799 (787-811)
-. . 3 4: 805 (793-817)
-1 2 . 4: 812 (800-824)
-1 . 3 4: 818 (806-830)
-. 2 3 4: 825 (813-837)
-1 2 3 4: 837 (825-849)
-```
+|Correct Answers|Base Score|Modifier Range|
+|:-:|:-:|:-:|
+`1 . . .`|662|650-674|
+`. 2 . .`|700|688-712|
+`1 2 . .`|712|700-724|
+`. . 3 .`|731|719-743|
+`1 . 3 .`|743|731-755|
+`. 2 3 .`|750|738-762|
+`1 2 3 .`|763|751-775|
+`. . . 4`|780|768-792|
+`1 . . 4`|792|780-804|
+`. 2 . 4`|799|787-811|
+`. . 3 4`|805|793-817|
+`1 2 . 4`|812|800-824|
+`1 . 3 4`|818|806-830|
+`. 2 3 4`|825|813-837|
+`1 2 3 4`|837|825-849|
 
 For example, if you get questions 1, 2, and 3 100% correct, but you make a lot of incorrect submissions and take longer than average, you'll to score closer to 751. If you get them correct in the first submission in record time, you'll score closer to 775.
 
