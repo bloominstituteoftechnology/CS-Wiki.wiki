@@ -1,10 +1,60 @@
-The test is four problems.
+The test is four problems, CodeSignal/HackerRank/Leetcode-style programming challenges.
 
-## Expected Knowledge
+The result score is between 300 and 850 (best). At Lambda, passing is 650.
 
-This isn't necessarily all the questions will be composed of, but is an indication of the roughly-expected level of skill.
+## Scoring
 
-### Question 1
+If you get 100% of the tests passing on a submission for a set of problems, you'll get a base score, listed in the table below. This base score is modified up or down based on a variety of factors.
+
+### Score Modifiers
+
+The score is modified ±12 points based on three factors:
+
+* Number of attempts
+  * Your score will be modded if you make more or fewer than the average number of submissions for a particular problem.
+  * Running the tests doesn't count as a submission. You must click the `Submit` button for it to count.
+* Time taken
+  * Your score will be modded if you take longer or shorter than the average amount of time to solve a problem.
+* Code quality
+  * Your code quality will be automatically judged based on a variety of factors, e.g.: consistent spacing and indentation.
+
+Again, the most the base score will change as determined by these factors is ±12 points.
+
+Strategy recommendation: don't worry about the modifiers. Just concentrate on UPER and solving the problem.
+
+### Partial Credit
+
+If you submit and pass fewer than 100% of the tests, you'll receive partial credit for the submission depending on how many tests you did pass. In other words, you won't achieve the base score for that problem, but will get part way toward the base score.
+
+### Scoring Table
+
+If you get 100% of tests passing for the listed questions in the left column, your base score is on the right. In parenthesis is the modifier range, ±12 points from the base score.
+
+```
+1 . . .: 662 (650-674)
+. 2 . .: 700 (688-712)
+1 2 . .: 712 (700-724)
+. . 3 .: 731 (719-743)
+1 . 3 .: 743 (731-755)
+. 2 3 .: 750 (738-762)
+1 2 3 .: 763 (751-775)
+. . . 4: 780 (768-792)
+1 . . 4: 792 (780-804)
+. 2 . 4: 799 (787-811)
+. . 3 4: 805 (793-817)
+1 2 . 4: 812 (800-824)
+1 . 3 4: 818 (806-830)
+. 2 3 4: 825 (813-837)
+1 2 3 4: 837 (825-849)
+```
+
+For example, if you get questions 1, 2, and 3 100% correct, but you make a lot of incorrect submissions and take longer than average, you'll to score closer to 751. If you get them correct in the first submission in record time, you'll score closer to 775.
+
+Strategy recommendation: if you get question 1 passing 100% of the tests, you'll score at least 650. Concentrate on that problem. If you can't get 100% passing on that, continue to question 2 to try to augment your score.
+
+## Question 1
+
+### Expected Knowledge
 
 * Working with numbers.
   * Basic operations with numbers.
@@ -14,7 +64,17 @@ This isn't necessarily all the questions will be composed of, but is an indicati
 * Basic array manipulation.
   * Iterating over an array.
 
-### Question 2
+### Can Include
+
+* Tasks that require a combination of 2 to 3 basic concepts. For example:
+  * Iterating over an array and taking into account some condition.
+  * Splitting a string by some condition.
+* Should usually be solvable using one loop.
+* The task description should clearly state the implementation steps.
+
+## Question 2
+
+### Expected Knowledge
 
 * Working with numbers.
   * Basic operations with numbers.
@@ -29,7 +89,9 @@ This isn't necessarily all the questions will be composed of, but is an indicati
   * Modifying the elements of an array.
   * Reversing an array.
 
-### Question 3
+## Question 3
+
+### Expected Knowledge
 
 * Includes everything from the previous task.
 * Splitting a task into smaller subtasks/functions.
@@ -40,8 +102,9 @@ This isn't necessarily all the questions will be composed of, but is an indicati
 * Using hashmaps.
   * Using built in hashmaps to store strings or integers as keys.
 
-### Question 4
+## Question 4
 
+### Expected Knowledge
 * Includes everything from previous tasks.
 * Working with trees.
   * Storing and traversing trees.
