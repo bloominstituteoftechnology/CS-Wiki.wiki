@@ -1,4 +1,4 @@
-The test is four problems, CodeSignal/HackerRank/Leetcode-style programming challenges.
+The test is four problems, which are CodeSignal/HackerRank/Leetcode-style programming challenges. Problem 1 is generally the easiest, progressing to the hardest with problem 4.
 
 The result score is between 300 and 850 (best). At Lambda, passing is 650.
 
@@ -50,9 +50,13 @@ If you get 100% of tests passing for the listed questions in the left column, yo
 
 For example, if you get questions 1, 2, and 3 100% correct, but you make a lot of incorrect submissions and take longer than average, you'll to score closer to 751. If you get them correct in the first submission in record time, you'll score closer to 775.
 
-Strategy recommendation: if you get question 1 passing 100% of the tests, you'll score at least 650. Concentrate on that problem. If you can't get 100% passing on that, continue to question 2 to try to augment your score.
+Strategy recommendation: Choose the problem that looks the easiest to tackle first. This is likely question 1, but read them all to find out.
+
+Strategy recommendation: If you get a question passing 100% of the tests, you'll score at least 650 (passing). Concentrate on that problem. If you can't get 100% passing on that, continue to the second-easiest question to try to augment your score.
 
 ## Question 1
+
+_NOTE: these aren't definitive or complete lists! They don't say _exactly_ what will be on the test, and the test questions might require more or less knowledge than listed. The information below is included to give you an idea of the relative difficulty of each question._
 
 ### Expected Knowledge
 
@@ -89,6 +93,14 @@ Strategy recommendation: if you get question 1 passing 100% of the tests, you'll
   * Modifying the elements of an array.
   * Reversing an array.
 
+### Can Include
+
+* Tasks that require a combination of 3 to 5 basic concepts. For example:
+  * Splitting a string into substrings, modifying each substring and comparing with other strings.
+  * Iterating over an array to produce two new arrays given some conditions, modifying the second array and appending it to the beginning of the first array.
+* Should usually be solvable using one to two nested loops.
+* The task description should clearly state the implementation steps.
+
 ## Question 3
 
 ### Expected Knowledge
@@ -102,9 +114,16 @@ Strategy recommendation: if you get question 1 passing 100% of the tests, you'll
 * Using hashmaps.
   * Using built in hashmaps to store strings or integers as keys.
 
+### Can Include
+
+* Implementing a specific comparator for strings.
+* Implementing a specific merge function for arrays.
+* Other implementation challenges that clearly explain what needs to be done and require translating the instructions into code.
+
 ## Question 4
 
 ### Expected Knowledge
+
 * Includes everything from previous tasks.
 * Working with trees.
   * Storing and traversing trees.
@@ -114,3 +133,9 @@ Strategy recommendation: if you get question 1 passing 100% of the tests, you'll
 * Fundamentals of discrete mathematics.
 * Brute-force search.
   * Checking all possible solutions to find the optimal solution.
+
+### Can Include
+
+* Tasks that require noticing an application of a certain algorithm, data-structure or technique.
+* Optimizing some queries with the help of data structures like hashmaps or sets.
+* Algorithms on trees like finding the longest path of a tree.
