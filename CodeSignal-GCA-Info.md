@@ -10,7 +10,7 @@ Since GCA is designed to measure skills that are important for almost all softwa
 2. What are the most common topics covered during technical interviews at successful US-based companies?
 3. What are the most common questions asked on StackOverflow that are about general programming and not specialized domain knowledge?
 
-CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a source for #1. They've used the book _Cracking the Coding Interview_, _CodeSignal Interview Practice Mode, Leetcode, CareerCup, and Glassdoor Interview Questions sections to identify #2. And StackOverflow public API for #3.
+CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a source for #1. They've used the book _Cracking the Coding Interview_, CodeSignal Interview Practice Mode, Leetcode, CareerCup, and Glassdoor Interview Questions sections to identify #2. And StackOverflow public API for #3.
 
 ## Scoring
 
