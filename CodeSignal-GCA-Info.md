@@ -12,6 +12,18 @@ Since GCA is designed to measure skills that are important for almost all softwa
 
 CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a source for #1. They've used the book _Cracking the Coding Interview_, CodeSignal Interview Practice Mode, Leetcode, CareerCup, and Glassdoor Interview Questions sections to identify #2. And StackOverflow public API for #3.
 
+## How to Practice
+
+Go to the CodeSignal Arcade and solve the following without looking up the answer. If you look up the answer, it doesn't count.
+
+* Solve the first 50 problems
+  * Except spend your earned coins to skip _Corner of 0s and 1s_
+  * Some of these are challenging--feel free to buy your way ahead if you need to come back to a hard problem later
+
+Keep solving more for more practice.
+
+You can also tackle leetcode algorithms problems, or problems on your site of choice.
+
 ## Scoring
 
 If you get 100% of the tests passing on a submission for a set of problems, you'll get a base score, listed in the table below. This base score is modified up or down based on a variety of factors.
