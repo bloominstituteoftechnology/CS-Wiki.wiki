@@ -14,7 +14,7 @@ CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a sou
 
 ## How to Practice
 
-Go to the CodeSignal Arcade and solve the following without looking up the answer. If you look up the answer, it doesn't count.
+Go to the [CodeSignal Arcade](https://app.codesignal.com/arcade) and solve questions in _The Core_ without looking up the answer. If you look up the answer, it doesn't count.
 
 * Solve the first 50 problems
   * Except spend your earned coins to skip _Corner of 0s and 1s_
@@ -22,7 +22,9 @@ Go to the CodeSignal Arcade and solve the following without looking up the answe
 
 Keep solving more for more practice.
 
-You can also tackle leetcode algorithms problems, or problems on your site of choice.
+Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
+
+You can also tackle [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
 
 ## Scoring
 
