@@ -2,6 +2,10 @@ The test is four problems, which are CodeSignal/HackerRank/Leetcode-style progra
 
 The result score is between 300 and 850 (best). At Lambda, passing is 650.
 
+This test is about your problem-solving skill, not about your Googling skill. You are expected to ponder the problems and come up with your own solution. Pasting solutions in from elsewhere and trying to make them work is prohibited. Even googling for another solution is prohibited. (You can, however, search for syntax help.)
+
+For this reason, you should practice this skill throughout CS. CS is all about using UPER to solve problems you've never seen before without Googling.
+
 ## Background
 
 Since GCA is designed to measure skills that are important for almost all software developers, CodeSignal has aimed to find the common denominator between three different sources of data.
@@ -14,17 +18,21 @@ CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a sou
 
 ## How to Practice
 
+Do the coursework in Lambda CS.
+
+* Try to generally restrict your searching to syntax unless otherwise directed
+* Don't search for problem solutions for the sprint challenges; syntax only
+* Same for the GCA, proctor-enforced
+
 Go to the [CodeSignal Arcade](https://app.codesignal.com/arcade) and solve questions in _The Core_ without looking up the answer. If you look up the answer, it doesn't count.
 
 * Solve the first 50 problems
   * Except spend your earned coins to skip _Corner of 0s and 1s_
   * Some of these are challenging--feel free to buy your way ahead if you need to come back to a hard problem later
+* Keep solving more for more practice.
+* Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
 
-Keep solving more for more practice.
-
-Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
-
-You can also tackle [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
+Head over to Leetcode and tackle [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
 
 ## Scoring
 
