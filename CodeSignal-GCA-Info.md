@@ -32,7 +32,7 @@ Go to the [CodeSignal Arcade](https://app.codesignal.com/arcade) and solve quest
 * Keep solving more for more practice.
 * Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
 
-Head over to Leetcode and tackle [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
+Head over to Leetcode and tackle the easy and medium [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
 
 ## Scoring
 
