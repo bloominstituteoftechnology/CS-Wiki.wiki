@@ -13,6 +13,8 @@ When you get to the end of the sequence, if you have the time, use what you have
 learned reflecting on the problem to repeat the steps and iterate on your
 solution.
 
+Remember: for most problems, the battle is won or lost with Understand and Plan. Don't undervalue these steps.
+
 --------------------------------
 
 <a name="understand"></a>
