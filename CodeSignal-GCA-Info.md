@@ -175,5 +175,5 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
 ## See Also
 
 * [Lambda's GCA HOWTO and FAQ](https://www.notion.so/lambdaschool/GCA-CodeSignal-Assessment-dc9f9d7a5ef24c40a309ad132c672e69)
-  * Using scratch paper is allowed, yes.
 * [GCA Setup and Proctoring Rules](https://support.codesignal.com/hc/en-us/articles/360051960134-General-Coding-Assessment-Rules-and-Setup)
+  * Using scratch paper is allowed.
