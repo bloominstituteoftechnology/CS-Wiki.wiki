@@ -172,8 +172,16 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
 * Optimizing some queries with the help of data structures like hashmaps or sets.
 * Algorithms on trees like finding the longest path of a tree.
 
+## Rules
+
+* [GCA Setup and Proctoring Rules](https://support.codesignal.com/hc/en-us/articles/360051960134-General-Coding-Assessment-Rules-and-Setup)
+* Additional clarifications to the rules:  
+  * Using scratch paper is allowed, but make it obvious (and maybe even say) that you're scribbling.
+  * Using an off-screen whiteboard is allowed, but make it obvious that's what you're doing.
+  * Recommend _against_ referring to written notes since the proctor won't know what you're looking at.
+    * Scan or take photos of your relevant notes so you can view them on-screen.
+  * Prohibited: PythonTutor or any other external IDE, editor, debugger, or environment.
+
 ## See Also
 
 * [Lambda's GCA HOWTO and FAQ](https://www.notion.so/lambdaschool/GCA-CodeSignal-Assessment-dc9f9d7a5ef24c40a309ad132c672e69)
-* [GCA Setup and Proctoring Rules](https://support.codesignal.com/hc/en-us/articles/360051960134-General-Coding-Assessment-Rules-and-Setup)
-  * Using scratch paper is allowed.
