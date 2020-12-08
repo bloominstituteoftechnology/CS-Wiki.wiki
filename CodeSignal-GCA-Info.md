@@ -86,6 +86,23 @@ Strategy recommendation: Choose the problem that looks the easiest to tackle fir
 
 Strategy recommendation: If you get a question passing 100% of the tests, you'll score at least 650 (passing). Concentrate on that problem. If you can't get 100% passing on that, continue to the second-easiest question to try to augment your score.
 
+## Implementation, Problem-Solving, and Speed Ratings
+
+In addition to the numeric score, additional ratings are presented. Lambda does not use these ratings, but they are included for your information.
+
+Speed is your rating compared to the average speed to solve the problems.
+
+The other two ratings are determined by which problems are solved, as shown below:
+
+|Solved Tasks|Implementation|Problem-Solving|
+|-|-|-|
+|`1 . . .`|Low|Low|
+|`. 2 . .`|Fair|Fair|
+|`1 2 . .`|Fair|Fair|
+|`1 2 3 .`|Good|Average|
+|`1 2 . 4`|Good|Good|
+|`1 2 3 4`|Excellent|Excellent|
+
 ## Question 1
 
 _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what will be on the test, and the test questions might require more or less knowledge than listed. The information below is included to give you an idea of the relative difficulty of each question._
