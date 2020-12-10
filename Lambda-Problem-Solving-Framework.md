@@ -13,6 +13,8 @@ When you get to the end of the sequence, if you have the time, use what you have
 learned reflecting on the problem to repeat the steps and iterate on your
 solution.
 
+In CS you'll be expected to solve problems you've never seen before _without searching for the answer_. You'll have to use UPER to find the answer yourself. This mirrors the problem-solving skills you'll use every day on the job.
+
 Remember: for most problems, the battle is won or lost with Understand and Plan. Don't undervalue these steps.
 
 --------------------------------
