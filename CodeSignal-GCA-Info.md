@@ -24,15 +24,16 @@ Do the coursework in Lambda CS.
 * Don't search for problem solutions for the sprint challenges; syntax only
 * Same for the GCA, proctor-enforced
 
-Go to the [CodeSignal Arcade](https://app.codesignal.com/arcade) and solve questions in _The Core_ without looking up the answer. If you look up the answer, it doesn't count.
+Additional, optional resources:
 
-* Solve the first 50 problems
-  * Except spend your earned coins to skip _Corner of 0s and 1s_
-  * Some of these are challenging--feel free to buy your way ahead if you need to come back to a hard problem later
-* Keep solving more for more practice.
-* Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
+* Go to the [CodeSignal Arcade](https://app.codesignal.com/arcade) and solve questions in _The Core_ without looking up the answer. If you look up the answer, it doesn't count.
+  * Solve the first 50 problems
+    * Except spend your earned coins to skip _Corner of 0s and 1s_
+    * Some of these are challenging--feel free to buy your way ahead if you need to come back to a hard problem later
+  * Keep solving more for more practice.
+  * Once you get a few hundred coins, unlock the interview practice and other things in the main menu.
 
-Head over to Leetcode and tackle the easy and medium [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
+* Head over to Leetcode and tackle the easy and medium [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
 
 ## Scoring
 
