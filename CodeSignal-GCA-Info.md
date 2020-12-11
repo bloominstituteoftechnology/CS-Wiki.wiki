@@ -4,7 +4,7 @@ The result score is between 300 and 850 (best). At Lambda, passing is 650.
 
 This test is about your problem-solving skill, not about your Googling skill. You are expected to ponder the problems and come up with your own solution. Pasting solutions in from elsewhere and trying to make them work is prohibited. Even googling for another solution is prohibited. (You can, however, search for syntax help.)
 
-For this reason, you should practice this skill throughout CS. CS is all about using UPER to solve problems you've never seen before without Googling.
+For this reason, you should practice this skill throughout CS. **CS is all about using UPER to solve problems you've never seen before without Googling, and the GCA measures this skill**.
 
 ## Background
 
