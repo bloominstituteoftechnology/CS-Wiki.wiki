@@ -35,6 +35,8 @@ Additional, optional resources:
 
 * Head over to Leetcode and tackle the easy and medium [leetcode algorithms](https://leetcode.com/problemset/algorithms/) problems, or problems on your site of choice.
 
+* Take the [GCA Practice Test](https://app.codesignal.com/standardized-test/GgvonNCksGzjey46c) (24-hour cooldown).
+
 ## Scoring
 
 If you get 100% of the tests passing on a submission for a set of problems, you'll get a base score, listed in the table below. This base score is modified up or down based on a variety of factors.
