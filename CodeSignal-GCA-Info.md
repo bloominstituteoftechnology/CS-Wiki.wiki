@@ -1,6 +1,6 @@
 The test is four problems, which are CodeSignal/HackerRank/Leetcode-style programming challenges. Problem 1 is generally the easiest, progressing to the hardest with problem 4.
 
-The result score is between 300 and 850 (best). At Lambda, passing is 650.
+The result score is between 300 and 850 (best). 650 is about the low end for Junior Dev.
 
 This test is about your problem-solving skill, not about your Googling skill. You are expected to ponder the problems and come up with your own solution. Pasting solutions in from elsewhere and trying to make them work is prohibited. Even googling for another solution is prohibited. (You can, however, search for syntax help.)
 
@@ -86,8 +86,6 @@ If you get 100% of tests passing for the listed questions in the left column, yo
 For example, if you get questions 1, 2, and 3 100% correct, but you make a lot of incorrect submissions and take longer than average, you'll to score closer to 751. If you get them correct in the first submission in record time, you'll score closer to 775.
 
 Strategy recommendation: Choose the problem that looks the easiest to tackle first. This is likely question 1, but read them all to find out.
-
-Strategy recommendation: If you get a question passing 100% of the tests, you'll score at least 650 (passing). Concentrate on that problem. If you can't get 100% passing on that, continue to the second-easiest question to try to augment your score.
 
 ## Implementation, Problem-Solving, and Speed Ratings
 
