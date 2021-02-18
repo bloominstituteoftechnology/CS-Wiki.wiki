@@ -199,6 +199,7 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
   * Recommend _against_ referring to written notes since the proctor won't know what you're looking at.
     * Scan or take photos of your relevant notes so you can view them on-screen.
   * Prohibited: PythonTutor or any other external IDE, editor, debugger, or environment.
+    * Exception: You **may** open a simple Python REPL in a terminal to quickly test commands or look up syntax.
 
 ## See Also
 
