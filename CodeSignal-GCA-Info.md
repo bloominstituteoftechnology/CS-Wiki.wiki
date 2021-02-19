@@ -201,6 +201,14 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
   * Prohibited: PythonTutor or any other external IDE, editor, debugger, or environment.
     * Exception: You **may** open a simple Python REPL in a terminal to quickly test commands or look up syntax.
 
+## Testing Link
+
+* **SIGN IN WITH YOUR LAMBDASTUDENTS EMAIL!** If you're not sure, log out and log back in again.
+  * **IF YOU DON'T, YOUR ATTEMPT WON'T COUNT!**
+* There is a 2-week cooldown (measured down to the minute of your previous submission).
+* [Take the GCA Now](https://app.codesignal.com/get-certified?invite=TGy6wcugpm4LMFEQX)
+  * If this link fails, DM `@Beej` on Slack to get it updated.
+
 ## See Also
 
 * [What to Expect on the GCA](https://support.codesignal.com/hc/en-us/articles/360040370853-What-is-the-structure-of-the-General-Coding-Assessment-) including a link to the [practice test](https://app.codesignal.com/standardized-test/GgvonNCksGzjey46c)
