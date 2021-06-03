@@ -203,7 +203,7 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
 
 ## Testing Link
 
-* **SIGN IN WITH YOUR LAMBDASTUDENTS EMAIL!** If you're not sure, log out and log back in again.
+* **SIGN IN WITH YOUR LAMBDASTUDENTS EMAIL!** If you're not sure, go to your CodeSignal profile and make sure it's set as your primary email.
   * **IF YOU DON'T, YOUR ATTEMPT WON'T COUNT!**
 * There is a 2-week cooldown (measured down to the minute of your previous submission).
 * [Take the GCA Now](https://app.codesignal.com/get-certified?invite=TGy6wcugpm4LMFEQX)
