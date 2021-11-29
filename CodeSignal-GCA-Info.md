@@ -18,7 +18,7 @@ CodeSignal has used MIT OCW, EdX, Coursera, and Udacity course catalogs as a sou
 
 ## How to Practice
 
-Do the coursework in Lambda CS.
+Do the coursework in BloomTech Applied CS.
 
 * Try to generally restrict your searching to syntax unless otherwise directed
 * Don't search for problem solutions for the sprint challenges; syntax only
@@ -89,7 +89,7 @@ Strategy recommendation: Choose the problem that looks the easiest to tackle fir
 
 ## Implementation, Problem-Solving, and Speed Ratings
 
-In addition to the numeric score, additional ratings are presented. Lambda does not use these ratings, but they are included for your information.
+In addition to the numeric score, additional ratings are presented. BloomTech does not use these detailed ratings, but they are included for your information.
 
 Speed is your rating compared to the average speed to solve the problems.
 
@@ -203,13 +203,13 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
 
 ## Testing Link
 
-* **SIGN IN WITH YOUR LAMBDASTUDENTS EMAIL!** If you're not sure, go to your CodeSignal profile and make sure it's set as your primary email.
+* **SIGN IN WITH YOUR BloomTech EMAIL!** If you're not sure it's the BloomTech email address, go to your CodeSignal profile and make sure it's set as your primary email.
   * **IF YOU DON'T, YOUR ATTEMPT WON'T COUNT!**
 * There is a 2-week cooldown (measured down to the minute of your previous submission).
 * [Take the GCA Now](https://app.codesignal.com/get-certified?invite=TGy6wcugpm4LMFEQX)
-  * If this link fails, DM `@Beej` on Slack to get it updated.
+  * If this link fails, ask your instructor to get an updated link.
 
 ## See Also
 
 * [What to Expect on the GCA](https://support.codesignal.com/hc/en-us/articles/360040370853-What-is-the-structure-of-the-General-Coding-Assessment-) including a link to the [practice test](https://app.codesignal.com/standardized-test/GgvonNCksGzjey46c)
-* [Lambda's GCA HOWTO and FAQ](https://www.notion.so/lambdaschool/GCA-CodeSignal-Assessment-dc9f9d7a5ef24c40a309ad132c672e69)
+* [BloomTech's GCA HOWTO and FAQ](https://www.notion.so/bloomtech/GCA-CodeSignal-Assessment-dc9f9d7a5ef24c40a309ad132c672e69)
