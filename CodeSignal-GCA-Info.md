@@ -206,7 +206,7 @@ _NOTE: these aren't definitive or complete lists! They don't say _exactly_ what 
 * **SIGN IN WITH YOUR BloomTech EMAIL!** If you're not sure it's the BloomTech email address, go to your CodeSignal profile and make sure it's set as your primary email.
   * **IF YOU DON'T, YOUR ATTEMPT WON'T COUNT!**
 * There is a 2-week cooldown (measured down to the minute of your previous submission).
-* [Take the GCA Now](https://app.codesignal.com/get-certified?invite=TGy6wcugpm4LMFEQX)
+* [Take the Official GCA Now](https://app.codesignal.com/public-test/6hQmprWmqmrjnjx7Z/XFg7zd3qhizXQr)
   * If this link fails, ask your instructor to get an updated link.
 
 ## See Also
