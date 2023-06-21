@@ -1,5 +1,5 @@
-[BloomTech Problem Solving Framework (UPER)](https://github.com/bloominstituteoftechnology/CS-Wiki/wiki/BloomTech-Problem-Solving-Framework) 
-
 [Open AI](https://chat.openai.com/)
 
 [Example Prompts](https://docs.google.com/document/d/19PrGl41YmRw3NtQZtHjVP87Cm-7qj-CSVeNO0oFbb6k/edit)
+
+[BloomTech Problem Solving Framework (UPER)](https://github.com/bloominstituteoftechnology/CS-Wiki/wiki/BloomTech-Problem-Solving-Framework) 
